@@ -12,7 +12,7 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
   color: #333;
-  background-color: #f4f4f4;
+  background-color: #533737;
 }
 
 .portfilio-img {
@@ -59,7 +59,13 @@ header {
   margin-bottom: 20px;
   border-radius: 4px;
 }
-
+.home,
+.about,
+.skills,
+.contact {
+  background-color: rgb(64, 84, 84);
+  color: #fff;
+}
 .home img {
   display: block;
   max-width: 100%;
