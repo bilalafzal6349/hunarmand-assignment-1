@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="section home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>
+          Hello! I'm <strong>Muhammad Bilal Afzal</strong>, a web developer with
+          a passion for building clean, responsive sites.
+        </p>
+        <div class="portfilio-img">
+          <img src="./images/portfilio-img.jpg" alt="A sample image" />
+        </div>
+      </section>
+      <section id="about" class="section about">
+        <h2>About Me</h2>
+        <p>
+          I'm a student of Artificial Intelligence from GCU Lahore,a
+          beginner-friendly developer from Punjab. I enjoy learning new
+          technologies and creating projects that make a difference. In my free
+          time, I like to read, code, and share knowledge with others.
+        </p>
+      </section>
+      <section id="skills" class="section skills">
+        <h2>My Skills</h2>
+        <ul>
+          <li>HTML &amp; CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Next Js</li>
+
+          <li>Responsive Design</li>
+
+          <li>Git &amp; Version Control</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="section contact">
+        <h2>Contact</h2>
+        <form>
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="Name"
+          />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="Email"
+          />
+
+          <label for="message">Message:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            placeholder="Your message here..."
+          ></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 My Portfolio</p>
+    </footer>
+  </body>
+</html>
